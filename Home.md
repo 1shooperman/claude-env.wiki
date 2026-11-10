@@ -34,6 +34,10 @@ curl -o- https://raw.githubusercontent.com/1shooperman/claude-env/main/install.s
 
 See the [README](https://github.com/1shooperman/claude-env#readme) for full install options and shell profile wiring instructions.
 
+## FAQ
+
+Showing the active env as an iTerm2 badge, and keeping new split panes from showing a stale badge: see the [FAQ](https://1shooperman.github.io/claude-env/faq).
+
 ## Community
 
 - [Code of Conduct](https://github.com/1shooperman/claude-env/blob/main/CODE_OF_CONDUCT.md) — community standards and reporting contact
